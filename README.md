@@ -1,73 +1,73 @@
-<h2 align="center">Olá, Sejam bem vindos ao meu Github</h2>
+<h1 align="center">Olá, eu sou Sérgio Joffer</h1>
+<p align="center"><strong>Desenvolvedor de Sistemas | Backend & Full Stack | Engenharia de Software</strong></p>
+<p align="center">Java • Spring Boot • Angular • PostgreSQL • Linux</p>
 
-###
+---
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/sergioDev-58/sergioDev-58/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/sergioDev-58/sergioDev-58/languages-output/languages.svg" height="150" alt="languages graph"  />
-</div>
+## Sobre mim
 
-###
+Sou desenvolvedor de sistemas, graduado em Engenharia de Software, com mais de 18 anos de experiência em desenvolvimento backend e full stack e administração de servidores Linux.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="30" alt="debian logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="30" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="30" alt="fedora logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-</div>
+Meu foco é construir aplicações seguras, escaláveis e de fácil manutenção, alinhando tecnologia às necessidades do negócio.
 
-###
+- Desenvolvimento de APIs REST e aplicações corporativas.
+- Arquitetura Hexagonal, Clean Architecture, SOLID e microsserviços.
+- Sistemas de gestão, ERP e soluções SaaS multi-tenant.
+- Bancos de dados relacionais, integração de sistemas e infraestrutura Linux.
+- Segurança de aplicações, autenticação e controle de acesso.
 
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-</div>
+## Tecnologias
 
-###
+**Backend**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-<br clear="both">
+**Frontend**  
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 
-<img src="https://raw.githubusercontent.com/sergioDev-58/sergioDev-58/snake-output/snake.svg" alt="Snake animation" />
+**Banco de dados e infraestrutura**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-###
+## Projetos e estudos
+
+| Repositório | Área |
+| --- | --- |
+| [Portfólio](https://github.com/sergioDev-58/portifolio) | Apresentação profissional |
+| [Dev Monitor](https://github.com/sergioDev-58/Dev-Monitor) | Projeto de desenvolvimento |
+| [Financeiro AMMA](https://github.com/sergioDev-58/Financeiro_AMMA) | Gestão financeira |
+| [Desafio Java](https://github.com/sergioDev-58/Desafio2_Java_RockSeat) | Estudos em Java |
+| [Node.js, Fastify e MongoDB](https://github.com/sergioDev-58/nodejs-fastify-mongodb-crud) | Desenvolvimento de APIs |
+| [Portal de Notícias](https://github.com/sergioDev-58/Portal-de-Noticias) | Desenvolvimento web |
+
+[Ver todos os repositórios públicos](https://github.com/sergioDev-58?tab=repositories)
+
+## Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=sergioDev-58.sergioDev-58&"  />
+  <img src="https://raw.githubusercontent.com/sergioDev-58/sergioDev-58/stats-output/stats.svg" height="150" alt="Estatísticas do GitHub" />
+  <img src="https://raw.githubusercontent.com/sergioDev-58/sergioDev-58/languages-output/languages.svg" height="150" alt="Linguagens mais utilizadas" />
 </div>
 
-###
+## Atividade de contribuições
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sergioDev-58/sergioDev-58/snake-output/snake.svg" alt="Animação de contribuições do GitHub" />
+</div>
+
+---
+
+<p align="center"><strong>Tecnologia, arquitetura e soluções que geram valor.</strong></p>
